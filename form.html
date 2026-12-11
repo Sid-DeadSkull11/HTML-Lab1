@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      background-color: #F0EBF8;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .form-container {
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    /* White cards for title and each question */
+    .card {
+      background-color: #ffffff;
+      border-radius: 8px;
+      padding: 24px;
+      margin-bottom: 12px;
+      border: 1px solid #dadce0;
+    }
+
+    /* Thick purple top bar on the header card */
+    .header-card {
+      border-top: 10px solid #673ab7;
+    }
+
+    h1 {
+      margin: 0 0 8px 0;
+      font-size: 28px;
+      font-weight: normal;
+    }
+
+    p {
+      margin: 0;
+      color: #5f6368;
+      font-size: 14px;
+    }
+
+    label {
+      display: block;
+      font-size: 16px;
+      margin-bottom: 16px;
+    }
+
+    /* Google Forms underline-style text boxes */
+    input[type="text"],
+    input[type="password"],
+    input[type="date"] {
+      width: 60%;
+      border: none;
+      border-bottom: 1px solid #dadce0;
+      padding: 8px 0;
+      font-size: 14px;
+      outline: none;
+    }
+
+    input[type="text"]:focus,
+    input[type="password"]:focus,
+    input[type="date"]:focus {
+      border-bottom: 2px solid #673ab7;
+    }
+
+    /* Purple Submit button */
+    input[type="submit"] {
+      background-color: #673ab7;
+      color: #ffffff;
+      border: none;
+      border-radius: 4px;
+      padding: 10px 24px;
+      font-size: 14px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #5e35b1;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="form-container">
+    <form action="" method="GET">
+
+      <!-- Title Card -->
+      <div class="card header-card">
+        <h1>Registration Form</h1>
+        <p>Please fill out your details below.</p>
+      </div>
+
+      <!-- Question 1 -->
+      <div class="card">
+        <label>Name *</label>
+        <input type="text" name="username" placeholder="Your answer" required>
+      </div>
+
+      <!-- Question 2 -->
+      <div class="card">
+        <label>Password (min 8 characters) *</label>
+        <input type="password" name="pwd" placeholder="Your answer" minlength="8" required>
+      </div>
+
+      <!-- Question 3 -->
+      <div class="card">
+        <label>Date of Birth *</label>
+        <input type="date" name="dob" required>
+      </div>
+
+      <!-- Submit Button -->
+      <input type="submit" value="Submit">
+
+    </form>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Registration Submitted</title>
+  <style>
+    body {
+      background-color: #F0EBF8;
+      font-family: Roboto, Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      color: #202124;
+    }
+
+    .form-container {
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background-color: #ffffff;
+      border-radius: 8px;
+      padding: 24px;
+      margin-bottom: 12px;
+      border: 1px solid #dadce0;
+      border-top: 10px solid #673ab7;
+    }
+
+    h1 {
+      margin: 0 0 12px 0;
+      font-size: 28px;
+      font-weight: normal;
+    }
+
+    p {
+      font-size: 14px;
+      color: #5f6368;
+      margin-bottom: 20px;
+    }
+
+    .summary {
+      background-color: #f8f9fa;
+      border-radius: 6px;
+      padding: 16px;
+      margin-bottom: 20px;
+      font-size: 14px;
+      line-height: 1.8;
+    }
+
+    a {
+      color: #673ab7;
+      font-size: 14px;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="form-container">
+    <div class="card">
+      <h1>Registration Complete</h1>
+      <p>Your response has been recorded.</p>
+
+      <div class="summary" id="details"></div>
+
+      <a href="index.html">Submit another response</a>
+    </div>
+  </div>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const detailsBox = document.getElementById("details");
+    const name = params.get("username") || "User";
+    const dob = params.get("dob") || "Not provided";
+    const mobile = params.get("phoneno") || "Not provided";
+    const email = params.get("email") || "Not provided";
+
+    detailsBox.innerHTML = `
+      <strong>Name:</strong> ${name}<br>
+      <strong>Date of Birth:</strong> ${dob}<br>
+      <strong>Mobile:</strong> ${mobile}<br>
+      <strong>Email:</strong> ${email}
+    `;
+  </script>
+</body>
+</html>

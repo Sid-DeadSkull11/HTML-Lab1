@@ -2,84 +2,130 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Registration Submitted</title>
+  <title>About the Author</title>
   <style>
     body {
       background-color: #F0EBF8;
       font-family: Roboto, Arial, sans-serif;
       margin: 0;
-      padding: 20px;
+      padding: 24px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      box-sizing: border-box;
       color: #202124;
-    }
-
-    .form-container {
-      max-width: 600px;
-      margin: 0 auto;
     }
 
     .card {
       background-color: #ffffff;
-      border-radius: 8px;
-      padding: 24px;
-      margin-bottom: 12px;
+      max-width: 440px;
+      width: 100%;
+      padding: 40px 36px;
+      border-radius: 12px;
       border: 1px solid #dadce0;
-      border-top: 10px solid #673ab7;
+      border-top: 8px solid #673ab7;
+      text-align: center;
+    }
+
+    .avatar {
+      width: 68px;
+      height: 68px;
+      background-color: #F0EBF8;
+      color: #673ab7;
+      font-size: 24px;
+      font-weight: 500;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 16px auto;
     }
 
     h1 {
-      margin: 0 0 12px 0;
-      font-size: 28px;
-      font-weight: normal;
+      margin: 0 0 4px 0;
+      font-size: 24px;
+      font-weight: 500;
+    }
+
+    .role {
+      color: #673ab7;
+      font-size: 14px;
+      margin: 0 0 18px 0;
     }
 
     p {
-      font-size: 14px;
       color: #5f6368;
-      margin-bottom: 20px;
+      font-size: 14px;
+      line-height: 1.6;
+      margin: 0 0 22px 0;
     }
 
-    .summary {
+    .skills {
+      font-size: 13px;
+      font-weight: 500;
+      color: #3c4043;
       background-color: #f8f9fa;
-      border-radius: 6px;
-      padding: 16px;
-      margin-bottom: 20px;
-      font-size: 14px;
-      line-height: 1.8;
+      padding: 10px 16px;
+      border-radius: 8px;
+      margin-bottom: 24px;
+      letter-spacing: 0.3px;
     }
 
-    a {
-      color: #673ab7;
+    .links {
+      margin-bottom: 28px;
       font-size: 14px;
+    }
+
+    .links a {
+      color: #673ab7;
+      text-decoration: none;
+      font-weight: 500;
+      margin: 0 10px;
+    }
+
+    .links a:hover {
       text-decoration: underline;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #673ab7;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 10px 24px;
+      border-radius: 4px;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .btn:hover {
+      background-color: #5e35b1;
     }
   </style>
 </head>
 <body>
-  <div class="form-container">
-    <div class="card">
-      <h1>Registration Complete</h1>
-      <p>Your response has been recorded.</p>
+  <div class="card">
+    <div class="avatar">YN</div>
+    <h1>Your Name</h1>
+    <div class="role">Developer &amp; Student</div>
 
-      <div class="summary" id="details"></div>
+    <p>
+      Hi! I built this registration page to practice clean web design and user-friendly interfaces.
+    </p>
 
-      <a href="index.html">Submit another response</a>
+    <div class="skills">
+      HTML &bull; CSS &bull; Python &bull; Java &bull; C / C++
     </div>
+
+    <div class="links">
+      <a href="https://twitter.com" target="_blank">Twitter</a>
+      <a href="https://github.com" target="_blank">GitHub</a>
+      <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+      <a href="mailto:you@example.com">Email</a>
+    </div>
+
+    <a href="index.html" class="btn">Back to Form</a>
   </div>
-
-  <script>
-    const params = new URLSearchParams(window.location.search);
-    const detailsBox = document.getElementById("details");
-    const name = params.get("username") || "User";
-    const dob = params.get("dob") || "Not provided";
-    const mobile = params.get("phoneno") || "Not provided";
-    const email = params.get("email") || "Not provided";
-
-    detailsBox.innerHTML = `
-      <strong>Name:</strong> ${name}<br>
-      <strong>Date of Birth:</strong> ${dob}<br>
-      <strong>Mobile:</strong> ${mobile}<br>
-      <strong>Email:</strong> ${email}
-    `;
-  </script>
 </body>
 </html>
